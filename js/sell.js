@@ -1,0 +1,1 @@
+App.$('#sellForm').addEventListener('submit', async e => { e.preventDefault(); if (!Forms.check(e.target)) return; const r = await MonSonAPI.applyAsStore(Object.fromEntries(new FormData(e.target))), m = App.$('#sellMsg'); m.className = 'note info'; m.textContent = r.ok ? r.message || 'Application sent. We will reply by email.' : r.message; if (r.ok) e.target.reset(); });

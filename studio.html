@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><link rel="icon" href="assets/img/icon.svg"><link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/studio.css">
+<title>Fitting room | MonSon</title>
+<meta name="description" content="Choose a model close to you, set your height and weight, and try real clothes on before you order.">
+</head>
+<body class="studio" data-nofoot="1">
+<main id="main" class="room">
+  <section class="view" id="view" aria-label="Your avatar">
+    <div class="rooms" id="rooms"></div>
+    <div class="ruler" id="ruler" aria-hidden="true"></div>
+    <p class="who" id="who"></p>
+    <div class="moves" id="moves" role="group" aria-label="What the model does" hidden></div>
+    <div class="view-tools"><button class="chip" id="cmp" aria-pressed="false">Compare two</button><button class="chip" id="mix">Surprise me</button><button class="chip" id="keepIt">Save outfit</button></div>
+  </section>
+  <aside class="panel" aria-label="Fitting room controls">
+    <div class="tabs" role="tablist"><button role="tab" id="t-wear" data-tab="wear" aria-controls="pane">Clothes</button><button role="tab" id="t-me" data-tab="me" aria-controls="pane">My avatar</button></div>
+    <div class="scroll" id="pane" role="tabpanel"></div>
+    <div class="panel-foot" id="foot"></div>
+  </aside>
+</main>
+<script src="js/config.js"></script><script src="js/data.js"></script><script src="js/market.js"></script><script src="js/fit.js"></script><script src="js/app.js"></script><script src="js/doll.js"></script><script src="js/live.js"></script><script src="js/less.js"></script><script src="js/studio.js"></script>
+</body>
+</html>
